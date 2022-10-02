@@ -1,0 +1,1 @@
+These are the coding standards I follow for Languages I work with. Please note I didn't create these and there will be a link at bottom of the page each time with reference to the creator
