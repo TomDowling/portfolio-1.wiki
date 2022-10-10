@@ -1,1 +1,0 @@
-Frontend coding standards
